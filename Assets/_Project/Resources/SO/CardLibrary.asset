@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8381dd550d7875e4aaa540e98650ff2f, type: 3}
+  m_Name: CardLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::CardAssetLibrary
+  Cards:
+  - Suit: 0
+    Rank: 14
+    Sprite: {fileID: 60537839, guid: 0b495e02b70aa7a439b104e9e2250bbb, type: 3}
+  - Suit: 0
+    Rank: 6
+    Sprite: {fileID: -384268691, guid: 0b495e02b70aa7a439b104e9e2250bbb, type: 3}
+  - Suit: 0
+    Rank: 7
+    Sprite: {fileID: 1265525914, guid: 0b495e02b70aa7a439b104e9e2250bbb, type: 3}
+  - Suit: 0
+    Rank: 8
+    Sprite: {fileID: 1415328698, guid: 0b495e02b70aa7a439b104e9e2250bbb, type: 3}
+  - Suit: 0
+    Rank: 13
+    Sprite: {fileID: 1642958054, guid: 0b495e02b70aa7a439b104e9e2250bbb, type: 3}
+  - Suit: 0
+    Rank: 9
+    Sprite: {fileID: -583794340, guid: 0b495e02b70aa7a439b104e9e2250bbb, type: 3}
+  - Suit: 0
+    Rank: 10
+    Sprite: {fileID: 746851852, guid: 0b495e02b70aa7a439b104e9e2250bbb, type: 3}
+  - Suit: 0
+    Rank: 11
+    Sprite: {fileID: 326703985, guid: 0b495e02b70aa7a439b104e9e2250bbb, type: 3}
+  - Suit: 0
+    Rank: 12
+    Sprite: {fileID: -614195528, guid: 0b495e02b70aa7a439b104e9e2250bbb, type: 3}
+  - Suit: 1
+    Rank: 14
+    Sprite: {fileID: 81383133, guid: 66eb8da3ba027344789ad28cc47b10a9, type: 3}
+  - Suit: 1
+    Rank: 6
+    Sprite: {fileID: -1245180989, guid: 66eb8da3ba027344789ad28cc47b10a9, type: 3}
+  - Suit: 1
+    Rank: 7
+    Sprite: {fileID: 1612811931, guid: 66eb8da3ba027344789ad28cc47b10a9, type: 3}
+  - Suit: 1
+    Rank: 8
+    Sprite: {fileID: -1381075343, guid: 66eb8da3ba027344789ad28cc47b10a9, type: 3}
+  - Suit: 1
+    Rank: 9
+    Sprite: {fileID: -140790978, guid: 66eb8da3ba027344789ad28cc47b10a9, type: 3}
+  - Suit: 1
+    Rank: 10
+    Sprite: {fileID: 2064294668, guid: 66eb8da3ba027344789ad28cc47b10a9, type: 3}
+  - Suit: 1
+    Rank: 11
+    Sprite: {fileID: 2123249333, guid: 66eb8da3ba027344789ad28cc47b10a9, type: 3}
+  - Suit: 1
+    Rank: 12
+    Sprite: {fileID: 1837822706, guid: 66eb8da3ba027344789ad28cc47b10a9, type: 3}
+  - Suit: 1
+    Rank: 13
+    Sprite: {fileID: 300816832, guid: 66eb8da3ba027344789ad28cc47b10a9, type: 3}
+  - Suit: 2
+    Rank: 14
+    Sprite: {fileID: -734584978, guid: a4ed44d278341dc46b4ba320e86e7d5d, type: 3}
+  - Suit: 2
+    Rank: 6
+    Sprite: {fileID: -1130742461, guid: a4ed44d278341dc46b4ba320e86e7d5d, type: 3}
+  - Suit: 2
+    Rank: 7
+    Sprite: {fileID: -1046684503, guid: a4ed44d278341dc46b4ba320e86e7d5d, type: 3}
+  - Suit: 2
+    Rank: 8
+    Sprite: {fileID: -774067303, guid: a4ed44d278341dc46b4ba320e86e7d5d, type: 3}
+  - Suit: 2
+    Rank: 9
+    Sprite: {fileID: 597929925, guid: a4ed44d278341dc46b4ba320e86e7d5d, type: 3}
+  - Suit: 2
+    Rank: 10
+    Sprite: {fileID: 1819428319, guid: a4ed44d278341dc46b4ba320e86e7d5d, type: 3}
+  - Suit: 2
+    Rank: 11
+    Sprite: {fileID: -1823295051, guid: a4ed44d278341dc46b4ba320e86e7d5d, type: 3}
+  - Suit: 2
+    Rank: 12
+    Sprite: {fileID: -1390076959, guid: a4ed44d278341dc46b4ba320e86e7d5d, type: 3}
+  - Suit: 2
+    Rank: 13
+    Sprite: {fileID: 1150123402, guid: a4ed44d278341dc46b4ba320e86e7d5d, type: 3}
+  - Suit: 3
+    Rank: 6
+    Sprite: {fileID: -1085643344, guid: 06d77465aeaaf6947b9195f473f963e4, type: 3}
+  - Suit: 3
+    Rank: 7
+    Sprite: {fileID: -2131881929, guid: 06d77465aeaaf6947b9195f473f963e4, type: 3}
+  - Suit: 3
+    Rank: 8
+    Sprite: {fileID: 1674046215, guid: 06d77465aeaaf6947b9195f473f963e4, type: 3}
+  - Suit: 3
+    Rank: 9
+    Sprite: {fileID: -1578950217, guid: 06d77465aeaaf6947b9195f473f963e4, type: 3}
+  - Suit: 3
+    Rank: 10
+    Sprite: {fileID: -364923313, guid: 06d77465aeaaf6947b9195f473f963e4, type: 3}
+  - Suit: 3
+    Rank: 14
+    Sprite: {fileID: -1819804418, guid: 06d77465aeaaf6947b9195f473f963e4, type: 3}
+  - Suit: 3
+    Rank: 13
+    Sprite: {fileID: -995636524, guid: 06d77465aeaaf6947b9195f473f963e4, type: 3}
+  - Suit: 3
+    Rank: 12
+    Sprite: {fileID: 292175457, guid: 06d77465aeaaf6947b9195f473f963e4, type: 3}
+  - Suit: 3
+    Rank: 11
+    Sprite: {fileID: 620111350, guid: 06d77465aeaaf6947b9195f473f963e4, type: 3}
+  CardBack: {fileID: 21300000, guid: 587a71cabb8568243adcddbca3bfbd34, type: 3}

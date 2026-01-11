@@ -1,0 +1,1456 @@
+fileFormatVersion: 2
+guid: 6e96a4abd11e87c4daa9da6c6088aaee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8274628331214712027
+    second: UiPack_0
+  - first:
+      213: -5662691767086822427
+    second: UiPack_1
+  - first:
+      213: 1129442395241739166
+    second: UiPack_2
+  - first:
+      213: -4048217064894876752
+    second: UiPack_3
+  - first:
+      213: -3839978088486709189
+    second: UiPack_4
+  - first:
+      213: -7333923569480055386
+    second: UiPack_5
+  - first:
+      213: -2632479421444529910
+    second: UiPack_6
+  - first:
+      213: -3767020166859042915
+    second: UiPack_7
+  - first:
+      213: -6816041366700125254
+    second: UiPack_8
+  - first:
+      213: 2205856636231634274
+    second: UiPack_9
+  - first:
+      213: 7920888313824818568
+    second: UiPack_10
+  - first:
+      213: -2357677146302524100
+    second: UiPack_11
+  - first:
+      213: -5978574399876170993
+    second: UiPack_12
+  - first:
+      213: 3055724160707304922
+    second: UiPack_13
+  - first:
+      213: -7214338004203754063
+    second: UiPack_14
+  - first:
+      213: 220414726669436188
+    second: UiPack_15
+  - first:
+      213: 7166273689033160737
+    second: UiPack_16
+  - first:
+      213: -3325960116940072600
+    second: UiPack_17
+  - first:
+      213: 6604916345743430810
+    second: UiPack_18
+  - first:
+      213: -4904000159396505346
+    second: UiPack_19
+  - first:
+      213: -2694701562226682997
+    second: UiPack_20
+  - first:
+      213: 265778472388876606
+    second: UiPack_21
+  - first:
+      213: 2558298287668632192
+    second: UiPack_22
+  - first:
+      213: 2543509387056519311
+    second: UiPack_23
+  - first:
+      213: 6897058848504771315
+    second: UiPack_24
+  - first:
+      213: 7685061433283255897
+    second: UiPack_25
+  - first:
+      213: -5613682424173916133
+    second: UiPack_26
+  - first:
+      213: 3802531115677857137
+    second: UiPack_27
+  - first:
+      213: 920106607136429710
+    second: UiPack_28
+  - first:
+      213: -21812287001591284
+    second: UiPack_29
+  - first:
+      213: 1007793438637661955
+    second: UiPack_30
+  - first:
+      213: -3076867185578933869
+    second: UiPack_31
+  - first:
+      213: 2131750165971116583
+    second: UiPack_32
+  - first:
+      213: -7436625735155425277
+    second: UiPack_33
+  - first:
+      213: -3218057951323940912
+    second: UiPack_34
+  - first:
+      213: -8859032075749942762
+    second: UiPack_35
+  - first:
+      213: -7366457272732978584
+    second: UiPack_36
+  - first:
+      213: -6225637805816438945
+    second: UiPack_37
+  - first:
+      213: -6456415624840778712
+    second: UiPack_38
+  - first:
+      213: 8726988365750211722
+    second: UiPack_39
+  - first:
+      213: -5952077287830739183
+    second: UiPack_40
+  - first:
+      213: 834257087433480898
+    second: UiPack_41
+  - first:
+      213: -3688921718354909245
+    second: UiPack_42
+  - first:
+      213: 7385004999477190643
+    second: UiPack_43
+  - first:
+      213: -1105890904615001329
+    second: UiPack_44
+  - first:
+      213: 3617180248958191524
+    second: UiPack_45
+  - first:
+      213: 8460651105194252815
+    second: UiPack_46
+  - first:
+      213: -2104191491710719885
+    second: UiPack_47
+  - first:
+      213: 9210833509091611213
+    second: UiPack_48
+  - first:
+      213: 5434007590767636682
+    second: UiPack_49
+  - first:
+      213: 3397380515921069213
+    second: UiPack_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UiPack_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 624
+        width: 465
+        height: 213
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5235095af5d9a2d80800000000000000
+      internalID: -8274628331214712027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_1
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 651
+        width: 715
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ebc24e07d31a61b0800000000000000
+      internalID: -5662691767086822427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_2
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 773
+        width: 214
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9376aadfd59caf00800000000000000
+      internalID: 1129442395241739166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_3
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 773
+        width: 215
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b334412708d1d7c0800000000000000
+      internalID: -4048217064894876752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_4
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 773
+        width: 214
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38577a0648a5bac0800000000000000
+      internalID: -3839978088486709189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_5
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 681
+        width: 215
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5c64fce5ba83a90800000000000000
+      internalID: -7333923569480055386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_6
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 680
+        width: 215
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01e546e9ed877bd0800000000000000
+      internalID: -2632479421444529910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_7
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 681
+        width: 214
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f42a4ed1bd8bbc0800000000000000
+      internalID: -3767020166859042915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_8
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 548
+        width: 91
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3987b6d7e8861a0800000000000000
+      internalID: -6816041366700125254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_9
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 487
+        width: 112
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 18, y: 18, z: 18, w: 19}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d460c6ce6cc9e10800000000000000
+      internalID: 2205856636231634274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_10
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 489
+        width: 111
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885321b64f5aced60800000000000000
+      internalID: 7920888313824818568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_11
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 488
+        width: 115
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35d49f7029d74fd0800000000000000
+      internalID: -2357677146302524100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_12
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 63
+        width: 733
+        height: 564
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bf2285246d70da0800000000000000
+      internalID: -5978574399876170993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_13
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 589
+        width: 215
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add998a2fec186a20800000000000000
+      internalID: 3055724160707304922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_14
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 586
+        width: 214
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bda5d1fec581eb90800000000000000
+      internalID: -7214338004203754063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_15
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 589
+        width: 214
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15856ea6021f0300800000000000000
+      internalID: 220414726669436188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_16
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 489
+        width: 92
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128bc0e93f7b37360800000000000000
+      internalID: 7166273689033160737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_17
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 493
+        width: 215
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8699ba435e0d7d1d0800000000000000
+      internalID: -3325960116940072600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_18
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 489
+        width: 214
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94553f0c6069ab50800000000000000
+      internalID: 6604916345743430810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_19
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 497
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef856b866dd71fbb0800000000000000
+      internalID: -4904000159396505346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_20
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 497
+        width: 67
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83d9cfc43f7a9ad0800000000000000
+      internalID: -2694701562226682997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_21
+      rect:
+        serializedVersion: 2
+        x: 1881
+        y: 497
+        width: 66
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e395fabcc1c30b300800000000000000
+      internalID: 265778472388876606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_22
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 375
+        width: 460
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a9af9fcb6e08320800000000000000
+      internalID: 2558298287668632192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_23
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 59
+        width: 341
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88106abf4c5c4320800000000000000
+      internalID: 2543509387056519311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_24
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 402
+        width: 80
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f277140b7647bf50800000000000000
+      internalID: 6897058848504771315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_25
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 402
+        width: 79
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e17e708a2d6aa60800000000000000
+      internalID: 7685061433283255897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_26
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 397
+        width: 85
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b109249e3913812b0800000000000000
+      internalID: -5613682424173916133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_27
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 397
+        width: 85
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175395d27ed45c430800000000000000
+      internalID: 3802531115677857137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_28
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 314
+        width: 449
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e865bd19510e4cc00800000000000000
+      internalID: 920106607136429710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_29
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 307
+        width: 122
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02088d27d182bff0800000000000000
+      internalID: -21812287001591284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_30
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 307
+        width: 67
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f97fcfac66cfd00800000000000000
+      internalID: 1007793438637661955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_31
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 306
+        width: 122
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391038eb895cc45d0800000000000000
+      internalID: -3076867185578933869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_32
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 214
+        width: 71
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722a6904b7f759d10800000000000000
+      internalID: 2131750165971116583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_33
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 214
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30068887b4ccbc890800000000000000
+      internalID: -7436625735155425277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_34
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 214
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d717b0e7592753d0800000000000000
+      internalID: -3218057951323940912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_35
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 215
+        width: 71
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a1227a3456e0580800000000000000
+      internalID: -8859032075749942762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_36
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 188
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86278adb32615c990800000000000000
+      internalID: -7366457272732978584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_37
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 215
+        width: 75
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f911486671a99a0800000000000000
+      internalID: -6225637805816438945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_38
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 162
+        width: 327
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c651f52343666a0800000000000000
+      internalID: -6456415624840778712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_39
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 135
+        width: 71
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84128b5ead7c1970800000000000000
+      internalID: 8726988365750211722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_40
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 135
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117ad2ffd39f56da0800000000000000
+      internalID: -5952077287830739183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_41
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 135
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca13d3a660e39b00800000000000000
+      internalID: 834257087433480898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_42
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 134
+        width: 78
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c76b3ded315eccc0800000000000000
+      internalID: -3688921718354909245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_43
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 138
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff525a6beecc7660800000000000000
+      internalID: 7385004999477190643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_44
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 134
+        width: 77
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03661ed41617a0f0800000000000000
+      internalID: -1105890904615001329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_45
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 63
+        width: 324
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a746b3954ec23230800000000000000
+      internalID: 3617180248958191524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_46
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 60
+        width: 71
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a9e9d8a554a6570800000000000000
+      internalID: 8460651105194252815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_47
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 60
+        width: 72
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378ee2d9cf86cc2e0800000000000000
+      internalID: -2104191491710719885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_48
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 60
+        width: 72
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d429ba2864473df70800000000000000
+      internalID: 9210833509091611213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_49
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 59
+        width: 75
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac03b7afc19796b40800000000000000
+      internalID: 5434007590767636682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiPack_50
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 60
+        width: 61
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d940f42449be52f20800000000000000
+      internalID: 3397380515921069213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4e4568a003fc6de4bb217ff5c40fe5e3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UiPack_0: -8274628331214712027
+      UiPack_1: -5662691767086822427
+      UiPack_10: 7920888313824818568
+      UiPack_11: -2357677146302524100
+      UiPack_12: -5978574399876170993
+      UiPack_13: 3055724160707304922
+      UiPack_14: -7214338004203754063
+      UiPack_15: 220414726669436188
+      UiPack_16: 7166273689033160737
+      UiPack_17: -3325960116940072600
+      UiPack_18: 6604916345743430810
+      UiPack_19: -4904000159396505346
+      UiPack_2: 1129442395241739166
+      UiPack_20: -2694701562226682997
+      UiPack_21: 265778472388876606
+      UiPack_22: 2558298287668632192
+      UiPack_23: 2543509387056519311
+      UiPack_24: 6897058848504771315
+      UiPack_25: 7685061433283255897
+      UiPack_26: -5613682424173916133
+      UiPack_27: 3802531115677857137
+      UiPack_28: 920106607136429710
+      UiPack_29: -21812287001591284
+      UiPack_3: -4048217064894876752
+      UiPack_30: 1007793438637661955
+      UiPack_31: -3076867185578933869
+      UiPack_32: 2131750165971116583
+      UiPack_33: -7436625735155425277
+      UiPack_34: -3218057951323940912
+      UiPack_35: -8859032075749942762
+      UiPack_36: -7366457272732978584
+      UiPack_37: -6225637805816438945
+      UiPack_38: -6456415624840778712
+      UiPack_39: 8726988365750211722
+      UiPack_4: -3839978088486709189
+      UiPack_40: -5952077287830739183
+      UiPack_41: 834257087433480898
+      UiPack_42: -3688921718354909245
+      UiPack_43: 7385004999477190643
+      UiPack_44: -1105890904615001329
+      UiPack_45: 3617180248958191524
+      UiPack_46: 8460651105194252815
+      UiPack_47: -2104191491710719885
+      UiPack_48: 9210833509091611213
+      UiPack_49: 5434007590767636682
+      UiPack_5: -7333923569480055386
+      UiPack_50: 3397380515921069213
+      UiPack_6: -2632479421444529910
+      UiPack_7: -3767020166859042915
+      UiPack_8: -6816041366700125254
+      UiPack_9: 2205856636231634274
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

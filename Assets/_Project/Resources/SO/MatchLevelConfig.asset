@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b19391d144821084a96a14c142d4272f, type: 3}
+  m_Name: MatchLevelConfig
+  m_EditorClassIdentifier: Assembly-CSharp::MatchGameConfig
+  Rows: 3
+  Columns: 4
+  CardIcons:
+  - {fileID: 21300000, guid: fffc200ddc924584eadac671b5d85999, type: 3}
+  - {fileID: 21300000, guid: f1550719c000baf4387b794ffc4cebe6, type: 3}
+  - {fileID: 21300000, guid: 26af71ac04132fe4d9b811baae644f8a, type: 3}
+  - {fileID: 21300000, guid: 9648e157c0dc8654c89a87d28e0bb2fa, type: 3}
+  - {fileID: 21300000, guid: 7d5119515dc7b1b45bffd0f882e811bd, type: 3}
+  CardBackImage: {fileID: 21300000, guid: 8910cdb8dd943034d9496267145d3f9e, type: 3}
