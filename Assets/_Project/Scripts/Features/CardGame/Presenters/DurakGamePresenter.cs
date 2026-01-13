@@ -80,6 +80,7 @@ public class DurakGamePresenter : IInitializable, System.IDisposable
 
         _isHumanAttacking = true; 
         _view.UpdateStatus("Your Turn: Attack!");
+        _view.AnimateTutorialButton();
     }
 
     private void GenerateDeck()

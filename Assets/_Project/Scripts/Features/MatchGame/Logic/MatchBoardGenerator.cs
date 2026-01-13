@@ -18,31 +18,33 @@ public class MatchBoardGenerator
 
     public List<CardData> GenerateBoard()
     {
-        int totalCards = _config.Rows * _config.Columns;
-        
+        var totalCards = _config.Rows * _config.Columns;
+    
         if (totalCards % 2 != 0) 
         {
             Debug.LogError("Match Game Error: Total cards must be even!");
             totalCards--; 
         }
 
-        int pairsNeeded = totalCards / 2;
-        List<CardData> deck = new List<CardData>();
+        var pairsNeeded = totalCards / 2;
+        List<CardData> deck = new();
 
-        for (int i = 0; i < pairsNeeded; i++)
+        for (var i = 0; i < pairsNeeded; i++)
         {
-            Sprite icon = _config.CardIcons[i % _config.CardIcons.Count];
+            var spriteIndex = i % _config.CardIcons.Count;
+        
+            var icon = _config.CardIcons[spriteIndex];
 
-            deck.Add(new CardData { TypeId = i, Icon = icon });
-            deck.Add(new CardData { TypeId = i, Icon = icon });
+            deck.Add(new CardData { TypeId = spriteIndex, Icon = icon });
+            deck.Add(new CardData { TypeId = spriteIndex, Icon = icon });
         }
 
         var rng = new System.Random();
-        int n = deck.Count;
+        var n = deck.Count;
         while (n > 1)
         {
             n--;
-            int k = rng.Next(n + 1);
+            var k = rng.Next(n + 1);
             (deck[k], deck[n]) = (deck[n], deck[k]); 
         }
 

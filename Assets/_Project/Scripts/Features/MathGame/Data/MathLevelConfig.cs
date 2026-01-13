@@ -6,5 +6,5 @@ public class MathLevelConfig : ScriptableObject
     [Header("Settings")] 
     public int MaxNumber;
     public int MinNumber;
-    public int TimeLimitPerQuestion;
+    public int TotalNumberOfQuestions;
 }

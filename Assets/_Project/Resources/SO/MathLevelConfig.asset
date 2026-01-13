@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MathLevelConfig
   MaxNumber: 10
   MinNumber: 1
-  TimeLimitPerQuestion: 5
+  TotalNumberOfQuestions: 7

@@ -51,7 +51,7 @@ public class MainMenuView : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.H)) OnQuitClicked?.Invoke();
+        if (Input.GetKeyDown(KeyCode.H) && !nameInputField.IsInteractable()) OnQuitClicked?.Invoke();
     }
     
     public void UpdateNameDisplay(string name)

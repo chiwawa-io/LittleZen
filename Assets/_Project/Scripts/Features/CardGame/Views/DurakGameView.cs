@@ -17,6 +17,7 @@ public class DurakGameView : MonoBehaviour
     [SerializeField] private Button actionButton;
     [SerializeField] private TextMeshProUGUI actionButtonText; 
     [SerializeField] private Button quitButton;
+    [SerializeField] private Button tutorialButton;
 
     public event Action OnQuitClicked;
     public event Action OnActionButtonClicked;
@@ -28,6 +29,7 @@ public class DurakGameView : MonoBehaviour
         
         actionButton.onClick.AddListener(() => OnActionButtonClicked?.Invoke());
         actionButton.gameObject.SetActive(false);
+        
     }
 
     public void UpdateStatus(string message)
@@ -54,7 +56,12 @@ public class DurakGameView : MonoBehaviour
         actionButton.transform.DOScale(1f, 0.4f).SetEase(Ease.OutBack);
         if(isActive) actionButtonText.text = text;
     }
-    
+
+    public void AnimateTutorialButton()
+    {
+        tutorialButton.transform.DOPunchScale(Vector3.one * 0.1f, 0.5f);
+    }
+
     private void OnDisable()
     {
         quitButton.onClick.RemoveAllListeners();

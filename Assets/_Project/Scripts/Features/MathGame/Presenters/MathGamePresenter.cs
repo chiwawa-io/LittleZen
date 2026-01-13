@@ -38,6 +38,7 @@ public class MathGamePresenter : IInitializable, System.IDisposable
         _view.OnAnswerSubmitted += HandleSubmit;
         _view.OnQuitClicked += HandleQuit;
         
+        HandleCounter();
         GenerateQuestion();
     }
 
@@ -88,6 +89,7 @@ public class MathGamePresenter : IInitializable, System.IDisposable
                 _audio.PlaySound(SoundType.UI_Success);
                 _view.AnimateSuccess();
                 _correctAnswersCount++;
+                HandleCounter();
                 
                 GenerateQuestion();
             }
@@ -100,6 +102,18 @@ public class MathGamePresenter : IInitializable, System.IDisposable
             }
         }
     }
+
+    private void HandleCounter()
+    {
+        _view.ShowCounter(_correctAnswersCount,_config.TotalNumberOfQuestions);
+        
+        if (_correctAnswersCount == _config.TotalNumberOfQuestions)
+        {
+            _audio.PlaySound(SoundType.Game_Win);
+            HandleQuit();
+        }
+    }
+
     private void HandleQuit()
     {
         _profile.SaveScore(GameType.MathGame, _correctAnswersCount*100);

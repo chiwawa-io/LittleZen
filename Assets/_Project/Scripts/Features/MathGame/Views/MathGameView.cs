@@ -12,6 +12,8 @@ public class MathGameView : MonoBehaviour
     [SerializeField] private TextMeshProUGUI firstNumberText;
     [SerializeField] private TextMeshProUGUI secondNumberText;
     [SerializeField] private TextMeshProUGUI signText;
+    [SerializeField] private TextMeshProUGUI numberOfQuestionsCompletedText;
+    [SerializeField] private TextMeshProUGUI totalNumberOfQuestionsText;
     [SerializeField] private TMP_InputField inputField;
     [SerializeField] private Button quitButton;
 
@@ -65,6 +67,12 @@ public class MathGameView : MonoBehaviour
         inputField.Select();
         
         questionText.transform.DOPunchScale(Vector3.one * 0.1f, 0.2f);
+    }
+
+    public void ShowCounter(int completedCount, int totalCount)
+    {
+        numberOfQuestionsCompletedText.text = completedCount.ToString();
+        totalNumberOfQuestionsText.text = $"/{totalCount}";
     }
 
     public void AnimateSuccess()
